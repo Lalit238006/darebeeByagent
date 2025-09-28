@@ -1,0 +1,32 @@
+[
+  {
+    "id": "wod-001",
+    "title": "Workout of the Day",
+    "image": "wod.png",
+    "steps": ["20 Jumping Jacks", "10 Push-Ups", "20 Squats", "10 Burpees"],
+    "difficulty": "Medium",
+    "duration": "15 min",
+    "tags": ["cardio", "strength"],
+    "featured": true
+  },
+  {
+    "id": "challenge-001",
+    "title": "Monthly Challenge",
+    "image": "challenge.png",
+    "steps": ["Day 1: 20 Squats", "Day 2: 25 Squats", "..."],
+    "difficulty": "Easy",
+    "duration": "30 days",
+    "tags": ["challenge"],
+    "featured": true
+  },
+  {
+    "id": "guide-001",
+    "title": "New Guide: HIIT Basics",
+    "image": "guide.png",
+    "steps": ["Warm up", "Intervals", "Cool down"],
+    "difficulty": "Medium",
+    "duration": "10 min",
+    "tags": ["guide", "hiit"],
+    "featured": true
+  }
+]
